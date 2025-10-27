@@ -1,2 +1,37 @@
 /* You can add global styles to this file, and also import other style files */
 @import "tailwindcss";
+
+html {
+  font-family: "Archivo", sans-serif;
+}
+
+@theme {
+  --color-*: initial;
+  --color-white: #fff;
+  --color-white-dark: #d7d8d8;
+  --color-surface: #fafafa;
+
+  --color-accent: #2a89ef;
+  --color-brand-light: #ecf4fe;
+  --color-accent-dark: #0a53a1;
+  --color-accent-red: #e61e32;
+  --color-accent-green: #15be78;
+  --color-accent-orange: #ff850a;
+
+  --color-border-dark: #636d7e;
+  --color-border-light: #d1d5db;
+
+  --color-heading: #080b12;
+  --color-paragraph: #374151;
+  --color-span: #9ca3af;
+  --color-placeholder: #89919f;
+
+  --text-heading-lg: 1.5rem;
+  --text-heading-md: 1.125rem;
+  --text-paragraph-lg: 1rem;
+  --text-paragraph-md: 0.875rem;
+  --text-paragraph-sm: 0.75rem;
+  --text-label-md: 1rem;
+  --text-label-sm: 0.875rem;
+  --text-link: 0.75rem;
+}
