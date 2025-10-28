@@ -1,0 +1,12 @@
+<button
+  (click)="onClick()"
+  class="bg-accent flex items-center py-3 px-4 text-white gap-2 rounded-xl shadow-md shadow-accent/20 font-semibold text-label-sm/snug"
+>
+  @if (hasIcon()) {
+    <img
+      src="images/icon-plus-circle.svg"
+      alt="Imagem de um circulo com um + no centro"
+    />
+  }
+  {{ buttonText() }}
+</button>
